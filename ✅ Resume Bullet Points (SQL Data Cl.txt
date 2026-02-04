@@ -1,0 +1,9 @@
+✅ Resume Bullet Points (SQL Data Cleaning Project)
+
+Cleaned and transformed a layoffs dataset (2,361 records) using SQL by handling 31.34% missing total_laid_off values and 33.25% missing percentage_laid_off values, improving data reliability for analysis.
+
+Identified and removed duplicate records using ROW_NUMBER() + PARTITION BY, reducing duplicate entries by 0.21% and ensuring unique records in the final staging table.
+
+Standardized and corrected categorical inconsistencies (company names, industries, and country formatting), improving overall data consistency by fixing issues in ~0.17%–0.47% of records.
+
+Performed contribution analysis on the cleaned dataset (386,379 layoffs) and derived insights such as USA contributing 66.38% of total layoffs and Post-IPO companies contributing 53.03%, enabling accurate business-level reporting.
